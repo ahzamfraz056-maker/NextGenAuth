@@ -1,0 +1,7 @@
+{
+  "name": "NextGenAuth",
+  "description": "NextGenAuth — Face Authentication Portal Demo. Features document management, secure face login simulation, and administrative controls.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
